@@ -1,0 +1,63 @@
+name: 🐛 问题反馈 · Bug report
+description: 报告异常、错误或不符合预期的行为。Report unexpected behavior.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: 请先搜索已有 Issue，移除密钥、令牌和个人信息。漏洞请走私密报告入口。Search existing issues first, redact secrets and personal data, and report vulnerabilities privately.
+  - type: textarea
+    id: actual
+    attributes:
+      label: 问题描述 · What happened?
+      description: 你做了什么，实际发生了什么？What did you do and what did you see?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 · Steps to reproduce
+      placeholder: |
+        1. 打开… / Open…
+        2. 点击… / Click…
+        3. 观察到… / Observe…
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期行为 · Expected behavior
+      description: 你原本希望看到什么？What did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行环境 · Environment
+      multiple: true
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Web
+        - iOS / iPadOS
+        - Android
+        - 其他或不确定 / Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 项目版本 · Version
+      placeholder: v1.2.3 / commit SHA
+  - type: textarea
+    id: logs
+    attributes:
+      label: 错误日志 · Logs
+      description: 仅贴相关片段。Include relevant excerpts only.
+      render: text
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息 · Additional context
+      description: 可附截图、环境详情或参考链接。Include screenshots, environment details or links.

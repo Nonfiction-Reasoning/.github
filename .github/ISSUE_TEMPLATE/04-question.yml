@@ -1,0 +1,29 @@
+name: 💬 使用咨询 · Question
+description: 询问使用方法、配置或排查思路。Ask about usage or configuration.
+title: "question: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: 请先搜索已有 Issue，移除密钥、令牌和个人信息。漏洞请走私密报告入口。Search existing issues first, redact secrets and personal data, and report vulnerabilities privately.
+  - type: textarea
+    id: goal
+    attributes:
+      label: 想要实现什么？ · What is your goal?
+    validations:
+      required: true
+  - type: textarea
+    id: blocker
+    attributes:
+      label: 遇到了什么困难？ · Where are you stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: 已尝试的方法 · What have you tried?
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充信息 · Additional context
+      description: 可附截图、环境详情或参考链接。Include screenshots, environment details or links.

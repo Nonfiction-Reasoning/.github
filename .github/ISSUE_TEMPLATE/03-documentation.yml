@@ -1,0 +1,25 @@
+name: 📖 文档改进 · Documentation
+description: 指出错误、遗漏或难以理解的内容。Report missing or unclear documentation.
+title: "docs: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: 请先搜索已有 Issue，移除密钥、令牌和个人信息。漏洞请走私密报告入口。Search existing issues first, redact secrets and personal data, and report vulnerabilities privately.
+  - type: input
+    id: location
+    attributes:
+      label: 文档位置 · Documentation location
+      placeholder: 页面链接、文件路径或缺失的章节 / URL, file path or missing section
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 当前问题 · What is missing or unclear?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议修改 · Suggested change
